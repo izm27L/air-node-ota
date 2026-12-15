@@ -1,11 +1,11 @@
 {
   "channel": "stable",
-  "version": "0.4.3-p4",
-  "version_code": 403,
+  "version": "0.4.4-p4",
+  "version_code": 404,
   "min_storage_ver": 1,
-  "size": 1190384,
-  "sha256": "43770092fc675ce27244c8968eb881c233f9f09c792752028a7b3f79e77e73d0",
-  "bin_url": "https://izm27l.github.io/air-node-ota/channels/stable/air_node_0.4.3-p4.bin",
-  "signature_b64": "MEUCIQCTEkVhibzrZgoOyC8Tv1dVU/Tw1irRnDyWj9CCuO+jBAIgY9/Dlo1RK0+2uEdnHHNBTHJkD3nom14ZI4FsXpBDNA4=",
-  "bin_sig_b64": "MEUCIQC3+PZvdovXwyjUKgPNWt1LLrx/IAd9Nq+RGIq6Fhw3MgIgROqdjEFUJdPGQRWaiiIFs49z6jvgrpXJ9eLpyiLnnH4="
+  "size": 1190496,
+  "sha256": "f623676bf1beae0a55ad0c03911efb5041ed22bf0b48342d663ed698b8095071",
+  "bin_url": "https://izm27l.github.io/air-node-ota/channels/stable/air_node_0.4.4-p4.bin",
+  "signature_b64": "MEQCIHWTxhi2fwfzme/lBFNn9W6D5rN1k4aGPca9NgZ1J5pKAiA6SxeKtvxoKww+GmN5ryask8/dTpYDpMQnaOH1tCkV6g==",
+  "bin_sig_b64": "MEUCIQDyK9YjnAuK0B5T4JqaW8agZ0n3D/kEg35u90QTr44HAQIgVTa00QQW+V0+KDprSmatOkBo3aG2qm/HOfZUnhkA5is="
 }
