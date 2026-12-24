@@ -1,0 +1,11 @@
+{
+  "channel": "beta",
+  "version": "0.4.25-rc1",
+  "version_code": 425,
+  "min_storage_ver": 1,
+  "size": 1237440,
+  "sha256": "3fe47e5e934577ae55e6c6b6daafb3ac04e3fbf70d425ef6b24398b8ee166afa",
+  "bin_url": "https://izm27l.github.io/air-node-ota/channels/beta/air_node_0.4.25-rc1.bin",
+  "signature_b64": "MEUCIHcZBQwehnAKxOU31IMjoxEd0+GIJCFAbAGioqqVSTy0AiEAoKk95vs0OT68eqo78hJa7lS4bdJKa0PG3lDgAYxbD48=",
+  "bin_sig_b64": "MEUCIQC157QdQXrtE5sw1q4Xo8QbCapMzri81Wtm21iEP9Yv0AIgcpRsb+kLFQ7B5IwbB6HbMtk56AApwg/XVyu7qaxZJqw="
+}
